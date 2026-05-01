@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LucySpace ✨ — Luciana's Digital World</title>
+  <meta name="description" content="LucySpace — Luciana's personal digital space. Pinterest-inspired creativity, fashion, code, and beach vibes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+
+<!-- Ambient background blobs -->
+<div class="blob-bg" aria-hidden="true">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+</div>
+
+<!-- Toast notification -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<nav id="mainNav">
+  <button class="nav-logo" onclick="showPage('page-home')" aria-label="Home">
+    Lucy<span>Space</span> 🌸
+  </button>
+
+  <ul class="nav-links" id="navLinks" role="menubar">
+    <li><button class="nav-btn" data-page="page-home"      role="menuitem">Home</button></li>
+    <li><button class="nav-btn" data-page="page-board"     role="menuitem">Inspiration</button></li>
+    <li><button class="nav-btn" data-page="page-love"      role="menuitem">I Love</button></li>
+    <li><button class="nav-btn" data-page="page-journey"   role="menuitem">CS Journey</button></li>
+    <li><button class="nav-btn" data-page="page-joys"      role="menuitem">Little Joys</button></li>
+    <li><button class="nav-btn" data-page="page-vibes"     role="menuitem">My Vibes</button></li>
+    <li><button class="nav-btn" data-page="page-aiprocess" role="menuitem">AI Process</button></li>
+  </ul>
+
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     PAGE 1 — HOME
+══════════════════════════════════════ -->
+<div id="page-home" class="page">
+
+  <section class="hero">
+    <div class="hero-deco hero-deco-1" aria-hidden="true"></div>
+    <div class="hero-deco hero-deco-2" aria-hidden="true"></div>
+
+    <div class="hero-avatar" aria-label="Luciana avatar">🌸</div>
+    <div class="hero-badge">Welcome to my world ✨</div>
+    <h1>Hi, I'm <em>Luciana</em>.<br>Welcome to LucySpace.</h1>
+    <p class="hero-intro">A Computer Science student at <strong>Montclair State University</strong> who believes creativity, code, and a little beach energy can take you anywhere. This is my digital home — curated with love.</p>
+
+    <div class="hero-cta-row">
+      <button class="btn" onclick="showPage('page-board')">📌 Explore My Board</button>
+      <button class="btn btn-outline" onclick="showPage('page-journey')">💻 My CS Story</button>
+    </div>
+
+    <div class="hero-tags">
+      <span class="tag">🎨 Creativity</span>
+      <span class="tag">👗 Fashion</span>
+      <span class="tag">🎵 Music</span>
+      <span class="tag">💄 Beauty</span>
+      <span class="tag">🌊 Beach Vibes</span>
+      <span class="tag">📌 Pinterest</span>
+      <span class="tag">💻 CS Student</span>
+      <span class="tag">🍓 Foodie</span>
+      <span class="tag">🌱 Growth</span>
+    </div>
+  </section>
+
+  <div class="wave-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 72" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,36 C240,72 480,0 720,36 C960,72 1200,0 1440,36 L1440,72 L0,72 Z" fill="rgba(255,255,255,0.55)"/>
+      <path d="M0,50 C360,10 1080,80 1440,42 L1440,72 L0,72 Z" fill="#f7f0e6"/>
+    </svg>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <h2 class="section-title">A little about <span>me</span></h2>
+      <p class="section-sub">Places, passions, and everything in between</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card"><span class="card-emoji">🎓</span><h3 class="card-title">Student Life</h3><p class="card-desc">Studying Computer Science at Montclair State — navigating algorithms, Java, and deadlines one coffee at a time.</p></div>
+      <div class="card"><span class="card-emoji">🌊</span><h3 class="card-title">Beach Soul</h3><p class="card-desc">Salt air, warm sand, golden sunsets — the ocean recharges me and it's my ultimate happy place.</p></div>
+      <div class="card"><span class="card-emoji">🎹</span><h3 class="card-title">Piano &amp; Music</h3><p class="card-desc">Music is my language. Playing piano is how I express what words sometimes can't. Lofi is my study soundtrack.</p></div>
+      <div class="card"><span class="card-emoji">📌</span><h3 class="card-title">Pinterest Obsessed</h3><p class="card-desc">I've been building vision boards forever. Pinterest is where my aesthetic lives — and LucySpace is its digital twin.</p></div>
+      <div class="card"><span class="card-emoji">💻</span><h3 class="card-title">CS + Creativity</h3><p class="card-desc">I love proving tech and creativity go together. Building this website is the perfect proof of that fusion.</p></div>
+      <div class="card"><span class="card-emoji">🌸</span><h3 class="card-title">Personal Growth</h3><p class="card-desc">Always evolving, always learning. Every day is a chance to become a slightly better version of myself.</p></div>
+    </div>
+
+    <div class="section-header" style="margin-top:64px">
+      <h2 class="section-title">Explore <span>LucySpace</span></h2>
+      <p class="section-sub">Jump into any corner of my world</p>
+    </div>
+    <div class="explore-grid">
+      <button class="explore-card" onclick="showPage('page-board')"><span class="explore-emoji">📌</span><h3>Inspiration Board</h3><p>Pin outfits, quotes, goals, and beautiful things.</p><span class="explore-arrow">→</span></button>
+      <button class="explore-card" onclick="showPage('page-love')"><span class="explore-emoji">💖</span><h3>Things I Love</h3><p>The passions and aesthetics that color my life.</p><span class="explore-arrow">→</span></button>
+      <button class="explore-card" onclick="showPage('page-journey')"><span class="explore-emoji">💻</span><h3>My CS Journey</h3><p>From zero to coder — finding confidence in tech.</p><span class="explore-arrow">→</span></button>
+      <button class="explore-card" onclick="showPage('page-joys')"><span class="explore-emoji">✨</span><h3>Little Joys</h3><p>Mood check, quotes, and daily inspiration.</p><span class="explore-arrow">→</span></button>
+      <button class="explore-card" onclick="showPage('page-vibes')"><span class="explore-emoji">🎵</span><h3>My Vibes</h3><p>Lofi player + calming aesthetic visuals.</p><span class="explore-arrow">→</span></button>
+      <button class="explore-card" onclick="showPage('page-aiprocess')"><span class="explore-emoji">🤖</span><h3>AI Process</h3><p>Every prompt that built this website.</p><span class="explore-arrow">→</span></button>
+    </div>
+  </div>
+
+  <footer><div class="footer-inner"><p>Made with <span class="footer-heart">💖</span> by <strong>Luciana</strong></p><p class="footer-sub">CSIT 212 Final Project · Montclair State University · LucySpace 🌸</p></div></footer>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     PAGE 2 — INSPIRATION BOARD
+══════════════════════════════════════ -->
+<div id="page-board" class="page">
+
+  <section class="hero hero--short">
+    <div class="hero-badge">📌 My Digital Pinboard</div>
+    <h1>Inspiration <em>Board</em></h1>
+    <p class="hero-intro">Save what inspires you. Outfits, quotes, goals, and everything beautiful.</p>
+  </section>
+
+  <div class="section">
+    <div class="pin-controls">
+      <h3>✨ Add a New Pin</h3>
+      <div class="pin-form">
+        <input id="pinTitle" type="text" placeholder="Pin title *" autocomplete="off" />
+        <select id="pinCat">
+          <option value="outfits">👗 Outfits</option>
+          <option value="hairstyles">💇 Hairstyles</option>
+          <option value="quotes">✨ Quotes</option>
+          <option value="study">📚 Study</option>
+          <option value="lifestyle">🌿 Lifestyle</option>
+          <option value="beauty">💄 Beauty</option>
+          <option value="beach">🌊 Beach</option>
+          <option value="goals">🎯 Goals</option>
+        </select>
+        <input id="pinImg" type="url" placeholder="Image URL (optional)" autocomplete="off" />
+        <textarea id="pinNote" placeholder="A little note… (optional)" rows="2"></textarea>
+        <button class="btn" onclick="addPin()">📌 Save Pin</button>
+      </div>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="Filter pins">
+      <button class="filter-btn active" data-cat="all"        onclick="setFilter('all',this)">All</button>
+      <button class="filter-btn"        data-cat="outfits"    onclick="setFilter('outfits',this)">👗 Outfits</button>
+      <button class="filter-btn"        data-cat="hairstyles" onclick="setFilter('hairstyles',this)">💇 Hair</button>
+      <button class="filter-btn"        data-cat="quotes"     onclick="setFilter('quotes',this)">✨ Quotes</button>
+      <button class="filter-btn"        data-cat="study"      onclick="setFilter('study',this)">📚 Study</button>
+      <button class="filter-btn"        data-cat="lifestyle"  onclick="setFilter('lifestyle',this)">🌿 Life</button>
+      <button class="filter-btn"        data-cat="beauty"     onclick="setFilter('beauty',this)">💄 Beauty</button>
+      <button class="filter-btn"        data-cat="beach"      onclick="setFilter('beach',this)">🌊 Beach</button>
+      <button class="filter-btn"        data-cat="goals"      onclick="setFilter('goals',this)">🎯 Goals</button>
+    </div>
+
+    <p class="pin-count" id="pinCount"></p>
+    <div id="pinGrid" class="pin-grid"></div>
+  </div>
+
+  <footer><div class="footer-inner"><p>Made with <span class="footer-heart">💖</span> by <strong>Luciana</strong> · LucySpace 🌸</p></div></footer>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     PAGE 3 — THINGS I LOVE
+══════════════════════════════════════ -->
+<div id="page-love" class="page">
+
+  <section class="hero hero--short">
+    <div class="hero-badge">💖 My Favorites</div>
+    <h1>Things I <em>Love</em></h1>
+    <p class="hero-intro">The passions, aesthetics, and little obsessions that make up who I am.</p>
+  </section>
+
+  <div class="section">
+    <div class="cards-grid cards-grid--love">
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-pink"><span>🎹</span></div>
+        <h3 class="card-title">Piano &amp; Music</h3>
+        <p class="card-desc">Piano is my first love. Whether playing classical or improvising something dreamy, music is where I find peace. Lofi playlists are essential for studying.</p>
+        <div class="love-tags"><span class="tag-sm">lofi</span><span class="tag-sm">classical</span><span class="tag-sm">piano</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-purple"><span>👗</span></div>
+        <h3 class="card-title">Fashion &amp; Outfits</h3>
+        <p class="card-desc">Style is self-expression. I love mixing soft feminine pieces with clean modern looks — linen sets, dainty jewelry. Soft girl meets minimalist.</p>
+        <div class="love-tags"><span class="tag-sm">soft girl</span><span class="tag-sm">minimal</span><span class="tag-sm">chic</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-sand"><span>🍓</span></div>
+        <h3 class="card-title">Food &amp; Cooking</h3>
+        <p class="card-desc">Food is love, full stop. Exploring cuisines and finding aesthetic cafés. Strawberry matcha latte? Always yes. Dark chocolate? Mandatory.</p>
+        <div class="love-tags"><span class="tag-sm">matcha</span><span class="tag-sm">café</span><span class="tag-sm">foodie</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-pink"><span>💄</span></div>
+        <h3 class="card-title">Beauty &amp; Skincare</h3>
+        <p class="card-desc">A proper skincare routine is my daily ritual. Serums, SPF, a dewy glow — makeup is an art form and I treat it like one.</p>
+        <div class="love-tags"><span class="tag-sm">glass skin</span><span class="tag-sm">SPF always</span><span class="tag-sm">glow</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-red"><span>🎯</span></div>
+        <h3 class="card-title">Goals &amp; Ambition</h3>
+        <p class="card-desc">I dream big and write it all down. Vision boards, affirmations, and showing up every single day — I believe in the power of intention.</p>
+        <div class="love-tags"><span class="tag-sm">vision board</span><span class="tag-sm">manifesting</span><span class="tag-sm">growth</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-blue"><span>✈️</span></div>
+        <h3 class="card-title">Dream Places</h3>
+        <p class="card-desc">Santorini. Amalfi Coast. Bali. Tokyo. My travel list is long and my passport is ready. I want to experience the world and bring its beauty back home.</p>
+        <div class="love-tags"><span class="tag-sm">santorini</span><span class="tag-sm">bali</span><span class="tag-sm">tokyo</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-blue"><span>🌊</span></div>
+        <h3 class="card-title">Nature &amp; The Beach</h3>
+        <p class="card-desc">Salt air, warm sand, waves — that's my therapy. Nothing resets me like a beach day. I feel most like myself near the water.</p>
+        <div class="love-tags"><span class="tag-sm">ocean</span><span class="tag-sm">sunsets</span><span class="tag-sm">coastal</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-purple"><span>📌</span></div>
+        <h3 class="card-title">Aesthetic &amp; Pinterest</h3>
+        <p class="card-desc">Curating beauty is an art. Hours spent building boards of palettes, interiors, fashion, and quotes. Pinterest is basically my second brain.</p>
+        <div class="love-tags"><span class="tag-sm">curation</span><span class="tag-sm">moodboard</span><span class="tag-sm">aesthetic</span></div>
+      </div>
+
+      <div class="card card--love">
+        <div class="love-icon-wrap love-sand"><span>📚</span></div>
+        <h3 class="card-title">Reading &amp; Growth</h3>
+        <p class="card-desc">Books, podcasts, and personal development are my quiet obsession. Growth never stops — there's always a next level to reach.</p>
+        <div class="love-tags"><span class="tag-sm">self-dev</span><span class="tag-sm">books</span><span class="tag-sm">podcasts</span></div>
+      </div>
+
+    </div>
+
+    <div class="quote-banner">
+      <p class="quote-banner-text">"She is a dreamer, a doer, a thinker.<br>She sees possibility in everything."</p>
+      <p class="quote-banner-attr">— the LucySpace manifesto</p>
+    </div>
+  </div>
+
+  <footer><div class="footer-inner"><p>Made with <span class="footer-heart">💖</span> by <strong>Luciana</strong> · LucySpace 🌸</p></div></footer>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     PAGE 4 — MY CS JOURNEY
+══════════════════════════════════════ -->
+<div id="page-journey" class="page">
+
+  <section class="hero hero--short">
+    <div class="hero-badge">💻 My Story in Tech</div>
+    <h1>My <em>CS Journey</em></h1>
+    <p class="hero-intro">From a girl intimidated by code to someone building entire websites. Here's how it happened.</p>
+  </section>
+
+  <div class="section">
+    <div class="journey-layout">
+
+      <div class="journey-col">
+        <div class="section-header">
+          <h2 class="section-title">The <span>Timeline</span></h2>
+          <p class="section-sub">Every chapter of my tech story</p>
+        </div>
+        <div class="journey-timeline">
+          <div class="timeline-item">
+            <div class="timeline-tag">Chapter 01</div>
+            <h3>The Beginning 🌱</h3>
+            <p>I chose Computer Science not knowing what I was getting into — intimidating, exciting, completely new. My first semester at Montclair State was a challenge that lit something in me.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-tag">Chapter 02</div>
+            <h3>Learning Java ☕</h3>
+            <p>Java was my first real programming language. Object-oriented programming, loops, conditionals — it all started to click. That feeling of a first working program is addictive.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-tag">Chapter 03</div>
+            <h3>Algorithms &amp; Logic 🧠</h3>
+            <p>Data structures pushed me to think differently. Sorting, searching, recursion — learning to think in a completely new language. Hard, but incredibly rewarding.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-tag">Chapter 04</div>
+            <h3>Web Development 🌐</h3>
+            <p>HTML, CSS, JavaScript — where creativity meets code. Building things you can see and interact with? That's the magic. I found my favorite corner of CS.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-tag">Chapter 05</div>
+            <h3>LucySpace — The Proof ✨</h3>
+            <p>This website is the culmination of everything. My CSIT 212 final project — and proof that a creative girl from New Jersey can build a beautiful, fully functional website.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="journey-col">
+        <div class="section-header">
+          <h2 class="section-title">My <span>Skills</span></h2>
+          <p class="section-sub">Built and growing every day</p>
+        </div>
+
+        <div class="card" style="margin-bottom:24px">
+          <div class="skill-bars" id="skillBars">
+            <div class="skill-bar-item"><label><span>HTML / CSS</span><span>85%</span></label><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div></div>
+            <div class="skill-bar-item"><label><span>JavaScript</span><span>70%</span></label><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70%"></div></div></div>
+            <div class="skill-bar-item"><label><span>Java</span><span>65%</span></label><div class="skill-bar-track"><div class="skill-bar-fill" data-width="65%"></div></div></div>
+            <div class="skill-bar-item"><label><span>Algorithms</span><span>55%</span></label><div class="skill-bar-track"><div class="skill-bar-fill" data-width="55%"></div></div></div>
+            <div class="skill-bar-item"><label><span>Problem Solving</span><span>80%</span></label><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div></div>
+            <div class="skill-bar-item"><label><span>Creative Design</span><span>90%</span></label><div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-emoji">🏫</span>
+          <h3 class="card-title">Montclair State University</h3>
+          <p class="card-desc">Majoring in Computer Science in the College of Science and Mathematics. MSU has given me the foundation, tools, and community to grow into the developer and creator I'm becoming.</p>
+          <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;">
+            <span class="tag">CS Major</span><span class="tag">New Jersey</span><span class="tag">Class of '27</span>
+          </div>
+        </div>
+
+        <div class="journey-manifesto">
+          <p>"I'm proof that you don't have to choose between being creative and being technical. I am both — and that's my superpower."</p>
+          <span>— Luciana 💜</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer><div class="footer-inner"><p>Made with <span class="footer-heart">💖</span> by <strong>Luciana</strong> · LucySpace 🌸</p></div></footer>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     PAGE 5 — LITTLE JOYS
+══════════════════════════════════════ -->
+<div id="page-joys" class="page">
+
+  <section class="hero hero--short">
+    <div class="hero-badge">✨ Interactive Corner</div>
+    <h1>Little <em>Joys</em></h1>
+    <p class="hero-intro">Check in with yourself. Find a quote. Discover what to do today.</p>
+  </section>
+
+  <div class="section">
+    <div class="joys-grid">
+
+      <div class="joy-panel">
+        <div class="joy-panel-header"><span class="joy-panel-icon">🌈</span><h3>How are you feeling today?</h3></div>
+        <div class="mood-grid">
+          <button class="mood-btn" onclick="selectMood('😊',this)"><span>😊</span>Happy</button>
+          <button class="mood-btn" onclick="selectMood('😴',this)"><span>😴</span>Tired</button>
+          <button class="mood-btn" onclick="selectMood('🎨',this)"><span>🎨</span>Creative</button>
+          <button class="mood-btn" onclick="selectMood('💻',this)"><span>💻</span>Focused</button>
+          <button class="mood-btn" onclick="selectMood('🌊',this)"><span>🌊</span>Dreamy</button>
+          <button class="mood-btn" onclick="selectMood('💭',this)"><span>💭</span>Reflective</button>
+        </div>
+        <div class="mood-result" id="moodResult">Pick a mood and see what the universe says ✨</div>
+      </div>
+
+      <div class="joy-panel">
+        <div class="joy-panel-header"><span class="joy-panel-icon">✨</span><h3>Your Daily Quote</h3></div>
+        <div class="quote-display">
+          <p id="quoteText">"She believed she could, so she did."</p>
+          <p class="quote-author" id="quoteAuthor">— R.S. Grey</p>
+        </div>
+        <button class="btn" onclick="newQuote()">✨ New Quote</button>
+      </div>
+
+      <div class="joy-panel joy-panel--wide">
+        <div class="joy-panel-header"><span class="joy-panel-icon">🌸</span><h3>What should I do today?</h3></div>
+        <div class="today-result" id="todayResult">Press the button and let the universe decide ✨</div>
+        <button class="btn" onclick="todayIdea()">🎲 Surprise Me</button>
+      </div>
+
+    </div>
+
+    <div class="section-header" style="margin-top:56px">
+      <h2 class="section-title">Daily <span>Affirmations</span></h2>
+      <p class="section-sub">Words to carry with you through the day</p>
+    </div>
+    <div class="affirmations-grid">
+      <div class="affirmation-card affirmation-card--purple"><span class="affirmation-icon">💜</span><p>"I am smart, capable, and worthy of everything I dream of."</p></div>
+      <div class="affirmation-card affirmation-card--blue"><span class="affirmation-icon">🌊</span><p>"Every challenge I face is making me stronger and wiser."</p></div>
+      <div class="affirmation-card affirmation-card--sand"><span class="affirmation-icon">🌸</span><p>"My creativity and my logic are both gifts. I use both."</p></div>
+      <div class="affirmation-card affirmation-card--red"><span class="affirmation-icon">✨</span><p>"I am building the life I've always imagined, one day at a time."</p></div>
+    </div>
+  </div>
+
+  <footer><div class="footer-inner"><p>Made with <span class="footer-heart">💖</span> by <strong>Luciana</strong> · LucySpace 🌸</p></div></footer>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     PAGE 6 — MY VIBES
+══════════════════════════════════════ -->
+<div id="page-vibes" class="page">
+
+  <section class="hero hero--short">
+    <div class="hero-badge">🎵 Cozy Corner</div>
+    <h1>My <em>Vibes</em></h1>
+    <p class="hero-intro">Music, nature visuals, and calm energy. Your soft landing spot.</p>
+  </section>
+
+  <div class="section">
+    <div class="vibes-layout">
+
+      <!-- Music Player -->
+      <div class="music-player">
+        <div class="player-header">
+          <div>
+            <div class="player-title">🎵 LucySpace Radio</div>
+            <div class="player-sub">Lofi · Piano · Nature — curated for cozy moods</div>
+          </div>
+          <span class="player-badge">NO AUTOPLAY</span>
+        </div>
+
+        <div class="track-list" id="trackList"></div>
+
+        <div class="now-playing-row">
+          <span class="now-playing-dot" id="npDot"></span>
+          <span id="nowPlaying" class="now-playing-label">Select a track to begin ✨</span>
+        </div>
+
+        <div class="player-controls">
+          <button class="player-ctrl-btn" onclick="prevTrack()" title="Previous" aria-label="Previous">⏮</button>
+          <button class="play-btn" id="playBtn" onclick="togglePlay()" aria-label="Play/Pause">▶</button>
+          <button class="player-ctrl-btn" onclick="nextTrack()" title="Next" aria-label="Next">⏭</button>
+          <div class="progress-wrap">
+            <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+            <div class="progress-time" id="progressTime">0:00 / 3:00</div>
+          </div>
+        </div>
+
+        <p class="player-note">✨ Simulated player — swap in a Spotify embed or link .mp3 files for real audio.</p>
+      </div>
+
+      <!-- Aesthetic Visuals -->
+      <div class="videos-panel">
+        <h3 class="videos-title">🌿 Aesthetic Moments</h3>
+        <p class="videos-sub">Muted · Looped · Calming nature visuals</p>
+        <div class="video-grid">
+          <div class="video-item video-ocean"><div class="video-placeholder"><span class="vp-emoji">🌊</span><span class="vp-label">Ocean Waves</span></div></div>
+          <div class="video-item video-sunset"><div class="video-placeholder"><span class="vp-emoji">🌅</span><span class="vp-label">Sunset Glow</span></div></div>
+          <div class="video-item video-flowers"><div class="video-placeholder"><span class="vp-emoji">🌸</span><span class="vp-label">Flower Field</span></div></div>
+          <div class="video-item video-sky"><div class="video-placeholder"><span class="vp-emoji">☁️</span><span class="vp-label">Drifting Clouds</span></div></div>
+        </div>
+        <p class="videos-note">Add <code>.mp4</code> files inside <code>.video-item</code> divs for real playback. All videos are <code>muted loop</code>.</p>
+      </div>
+
+    </div>
+
+    <div class="section-header" style="margin-top:56px">
+      <h2 class="section-title">The <span>Aesthetic</span></h2>
+      <p class="section-sub">Words that define this space's energy</p>
+    </div>
+    <div class="vibe-tags">
+      <span class="vibe-tag">✨ soft</span>
+      <span class="vibe-tag">🌊 coastal</span>
+      <span class="vibe-tag">🎹 melodic</span>
+      <span class="vibe-tag">💜 dreamy</span>
+      <span class="vibe-tag">🌸 feminine</span>
+      <span class="vibe-tag">📌 curated</span>
+      <span class="vibe-tag">🕯️ cozy</span>
+      <span class="vibe-tag">🌿 calm</span>
+      <span class="vibe-tag">💻 creative-tech</span>
+      <span class="vibe-tag">🌺 blooming</span>
+    </div>
+  </div>
+
+  <footer><div class="footer-inner"><p>Made with <span class="footer-heart">💖</span> by <strong>Luciana</strong> · LucySpace 🌸</p></div></footer>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     PAGE 7 — AI PROJECT PROCESS
+══════════════════════════════════════ -->
+<div id="page-aiprocess" class="page">
+
+  <section class="hero hero--short">
+    <div class="hero-badge">🤖 CSIT 212 Final Project</div>
+    <h1>AI Project <em>Process</em></h1>
+    <p class="hero-intro">Every prompt that brought LucySpace to life. Transparent AI-assisted web development.</p>
+  </section>
+
+  <div class="section">
+
+    <div class="ai-overview-card">
+      <span style="font-size:2rem">📋</span>
+      <div>
+        <h3 style="color:white;font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:8px">Project Overview</h3>
+        <p style="color:rgba(255,255,255,0.75);font-size:0.87rem;line-height:1.7">LucySpace was built as the CSIT 212 final project using HTML, CSS, and JavaScript only — with the entire design and development guided through AI prompting. Below are the exact prompts used and the results they generated.</p>
+      </div>
+    </div>
+
+    <div class="prompt-card"><div class="prompt-num">1</div><div class="prompt-section"><div class="prompt-label prompt-label--p">Prompt</div><div class="prompt-text">Create a complete multi-page personal website called "LucySpace" for Luciana, a CS student at Montclair State University. Pinterest-style digital space representing identity, personality, creativity, and student life — a mix of Pinterest, personal diary, lifestyle blog, and cozy beach mood board. HTML, CSS, and JavaScript only.</div></div><div class="prompt-section"><div class="prompt-label prompt-label--r">Result</div><div class="result-text">Generated full 7-page site with sticky nav, JavaScript page-switching, and consistent brand identity using Poppins + Playfair Display fonts, lavender/beige/Pinterest red palette, and smooth fade-in animations between pages.</div></div></div>
+
+    <div class="prompt-card"><div class="prompt-num">2</div><div class="prompt-section"><div class="prompt-label prompt-label--p">Prompt</div><div class="prompt-text">Design the aesthetic: soft lavender background, beige/sand tones, Pinterest red (#E60023) as accent. Feminine, chic, clean, modern. Rounded edges, soft shadows, smooth hover animations. Poppins + Playfair Display. Add beach details — waves, gradients, calm textures.</div></div><div class="prompt-section"><div class="prompt-label prompt-label--r">Result</div><div class="result-text">Generated a complete CSS design system with custom properties, animated background blobs, wave SVG dividers, card hover effects with sliding red accent borders, pill-shaped filter buttons, and cubic-bezier transitions throughout.</div></div></div>
+
+    <div class="prompt-card"><div class="prompt-num">3</div><div class="prompt-section"><div class="prompt-label prompt-label--p">Prompt</div><div class="prompt-text">Build an Inspiration Board with Pinterest-style masonry grid. Users add pins with title, category (outfits, hairstyles, quotes, study, lifestyle, beauty, beach, goals), optional image URL, and note. Use localStorage. Allow deleting pins on hover. Add category filter buttons.</div></div><div class="prompt-section"><div class="prompt-label prompt-label--r">Result</div><div class="result-text">Fully functional pin board using CSS columns for masonry. Pins save to localStorage and survive page refreshes. Responsive pin-form grid. Delete buttons on hover. Category emoji icons for pins without images. Pre-seeded with sample starter pins and a toast notification on save.</div></div></div>
+
+    <div class="prompt-card"><div class="prompt-num">4</div><div class="prompt-section"><div class="prompt-label prompt-label--p">Prompt</div><div class="prompt-text">Add interactive features to "Little Joys": a mood selector with 6 moods + personalized messages, a random quote generator from a curated collection, and a "What should I do today?" button with activity suggestions. Warm and personal feel.</div></div><div class="prompt-section"><div class="prompt-label prompt-label--r">Result</div><div class="result-text">Three interactive panels: mood grid with 6 emoji buttons and custom messages, quote rotator from 12 curated quotes, random activity generator with 12 unique ideas. Clean JavaScript state management with expressive UI feedback and affirmations grid.</div></div></div>
+
+    <div class="prompt-card"><div class="prompt-num">5</div><div class="prompt-section"><div class="prompt-label prompt-label--p">Prompt</div><div class="prompt-text">Create a music player in "My Vibes" with track list (lofi, piano, nature). Play/pause + prev/next buttons with NO autoplay. Simulated progress bar. Aesthetic nature video placeholders (ocean, sunset, flowers, sky) — muted and looped. Calm, cozy vibe.</div></div><div class="prompt-section"><div class="prompt-label prompt-label--r">Result</div><div class="result-text">Dark-themed music player with 5 tracks, animated progress bar, prev/next/play-pause. Tracks highlight when selected. 4 styled video placeholders with gradient overlays. "NO AUTOPLAY" badge. No audio starts without user interaction. Note included for swapping in real audio files.</div></div></div>
+
+    <div class="prompt-card"><div class="prompt-num">6</div><div class="prompt-section"><div class="prompt-label prompt-label--p">Prompt</div><div class="prompt-text">Make the website fully responsive for mobile and tablet. Nav collapses to hamburger menu. Cards and grids reflow to single columns. Pin masonry adapts. Typography scales with clamp(). All pages look polished on any screen size.</div></div><div class="prompt-section"><div class="prompt-label prompt-label--r">Result</div><div class="result-text">Hamburger toggles mobile nav with animated transition. CSS media queries at 700px + 900px. All grids switch to single columns on mobile. Pin board uses CSS columns min-width for auto-reflow. Hero text uses clamp() for fluid sizing throughout.</div></div></div>
+
+    <div class="prompt-card"><div class="prompt-num">7</div><div class="prompt-section"><div class="prompt-label prompt-label--p">Prompt</div><div class="prompt-text">Make LucySpace more polished and personal. Check: navigation works, Inspiration Board saves data, music does not autoplay, videos are muted, design is lavender + beige + Pinterest red. Looks like a real aesthetic website, not basic.</div></div><div class="prompt-section"><div class="prompt-label prompt-label--r">Result</div><div class="result-text">Fixed all nav bugs (event delegation, active state on load, Google Fonts crossorigin). Added toast notifications for pin saves, starter sample pins, prev/next track controls, polished explore cards, love-page colored icon wraps, affirmations grid, richer hero CTAs, section headers, and visual polish across all 7 pages.</div></div></div>
+
+    <div class="reflection-card">
+      <span class="card-emoji">💭</span>
+      <h3 class="card-title">My Reflection</h3>
+      <p class="card-desc">Building LucySpace through AI prompting taught me to think like a developer before writing a single line of code. Every prompt had to be specific, creative, and technical all at once. I learned that great AI outputs start with great human intent. LucySpace isn't just an assignment — it's a real piece of the internet that represents who I am. That feels pretty amazing.</p>
+    </div>
+
+  </div>
+
+  <footer><div class="footer-inner"><p>Made with <span class="footer-heart">💖</span> by <strong>Luciana</strong> · CSIT 212 · Montclair State University 🌸</p></div></footer>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
